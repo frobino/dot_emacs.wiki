@@ -65,3 +65,4 @@ At the moment, it is considered sufficient the one provided by vhdl-mode:
 
 http://stackoverflow.com/questions/16814436/vhdl-tags-not-efficient-in-vim-with-ctagstaglist  
 https://www.reddit.com/r/emacs/comments/3pni17/ctags_etags_or_gtags/
+https://www.gnu.org/software/emacs/manual/html_node/emacs/Etags-Regexps.html
