@@ -2,10 +2,9 @@
 
 ## Autocomplete variables names/functions
 
+At the moment, it is considered sufficient the one provided by vhdl-mode. 
+
 ## Source code navigation:
-   * jump from function instantiation(s) och function definition and viceversa 
-   * if possible, with SAME button combinations between the different languages (ex: M-, M-.)
-   * specify which Backend for each mode (gtags, etags, or... and why)
 
 **Which backend?**
 
@@ -25,22 +24,44 @@ M-x ctags-create-tags-table or ctags -e -R --languages=vhdl ./<root folder>
 M-x ctags-update-tags-table
 
 * find entity/function declaration from a component/function instantiation:  
-M-. a.k.a. "classic" find-tag. 
+M-. a.k.a. "classic" [find-tag](https://www.gnu.org/software/emacs/manual/html_node/emacs/Find-Tag.html#Find-Tag). 
 
 * list component/function instantiation from a component/function declaration:  
 I have not find yet a stable solution, depending on how VHDL is written.  
 M-x ctags-search work.<entity name> then M-,
 M-. M-,
-M-x tags-apropos <entity name>
+M-x [tags-apropos](https://www.gnu.org/software/emacs/manual/html_node/emacs/List-Tags.html#List-Tags) <entity name>
 
 ## Automatic indentation of code (t.ex. beautify)
 
+At the moment, it is considered sufficient the one provided by vhdl-mode:  
+C-c M-b for a portion of text  
+C-c C-b for the whole buffer  
+
 ## Narrowing 
+
+**TBD**
 
 ## Flycheck and visualization of errors
 
+**TBD**
+
+Flycheck for VHDL: https://gist.github.com/MasWag/4b74f9ac8f1014a73246
+
 ## Debug possiblility (ex: gdb, gcc integration)
+
+**TBD**
+
    * compile
    * breakpoint
 
 ## sr-speedbar with code browser
+
+At the moment, it is considered sufficient the one provided by vhdl-mode:  
+
+## Additional notes:
+
+**Improve ctags VHDL parser**  
+
+http://stackoverflow.com/questions/16814436/vhdl-tags-not-efficient-in-vim-with-ctagstaglist  
+https://www.reddit.com/r/emacs/comments/3pni17/ctags_etags_or_gtags/
