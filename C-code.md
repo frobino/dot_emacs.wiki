@@ -38,6 +38,10 @@ Main shortcuts/commands
 
 ## sr-speedbar with code browser
 
+Can be slow to update on startup. 
+When required a quick refresh: 
+M-x speedbar-update-contents
+
 ## Others
 
 ## Comments (to be removed)
