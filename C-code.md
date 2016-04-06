@@ -2,8 +2,14 @@
 
 ## Autocomplete variables names/functions
 
-1.
-2.
+1. Autocomplete with cedet and semantics
+
+Does not work yet with std library, trying to follow commit bff7b88eec9f33d5853a4cff6ee5061ec908ae49 5/1/2016 log. 
+
+Crashing with company?
+
+2. Company with clang backend.
+
 3.
 
 ## Source code navigation:
