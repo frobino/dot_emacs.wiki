@@ -2,15 +2,21 @@
 
 ## Autocomplete variables names/functions
 
-1. Autocomplete with cedet and semantics
+1. **FRONTEND**: **company**; **BACKEND**: switchable between **cedet/semantics** and **clang**
+
+* company-other-backend command used to switch between backends (e.g. (define-key company-active-map (kbd "C-e") #'company-other-backend) ). 
+
+* the used backend is displayed in mode line when completion are proposed. 
+
+OLD NOTES TO BE REMOVED:
 
 Does not work yet with std library, trying to follow commit bff7b88eec9f33d5853a4cff6ee5061ec908ae49 5/1/2016 log. 
 
 Crashing with company?
 
-2. Company with clang backend.
+2. **Function args** 
 
-3.
+
 
 ## Source code navigation:
 
