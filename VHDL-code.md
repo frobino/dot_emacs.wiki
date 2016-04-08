@@ -44,7 +44,10 @@ C-c C-b for the whole buffer
 
 ## Flycheck and visualization of errors
 
-**TBD**
+Configured by default flycheck with ghdl backend. It requires ghdl installed and present in the path. 
+NOTE: errors about "non visible libraries" can occour, this is due to the fact that the compiler compiles the single file, not the whole project. However, if we provide a work folder with all project compiled the problem should not persist. However, we can live with that.
+
+If ghdl is not in the path, the flycheck mode is disabled. 
 
 Flycheck for VHDL: https://gist.github.com/MasWag/4b74f9ac8f1014a73246
 
@@ -52,7 +55,8 @@ Flycheck for VHDL: https://gist.github.com/MasWag/4b74f9ac8f1014a73246
 
 **TBD**
 
-   * compile
+   * compile: compilation is included in vhdl-mode (C-c C-k). Ghdl is configured by default and expected in the path. Depending on the compilator used, we could be forced to create the "work" directory (for example, when using Modelsim, this can be achieved with the command "vlib work"). 
+
    * breakpoint
 
 ## sr-speedbar with code browser
