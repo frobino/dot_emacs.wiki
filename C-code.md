@@ -4,19 +4,15 @@
 
 1. **FRONTEND**: **company**; **BACKEND**: switchable between **cedet/semantics** and **clang**
 
-* company-other-backend command used to switch between backends (e.g. (define-key company-active-map (kbd "C-e") #'company-other-backend) ). 
+  * company will use semantic by default to complete names. We decided to use semantic because it is the "smartest" autocomplete (when it works). So starting to write a name and then pressing tab will activate company to autocomplete looking in the "semantic database". If semantic cannot complete properly, we can try using another backend (see next point).
 
-* the used backend is displayed in mode line when completion are proposed. 
+  * company-other-backend command used to switch between backends shift-tab (a.k.a. <backtab>). Tries to autocomplete using other backends, mainly clang and gtags. 
 
-OLD NOTES TO BE REMOVED:
+  * the used backend is displayed in mode line when completion are proposed. 
 
-Does not work yet with std library, trying to follow commit bff7b88eec9f33d5853a4cff6ee5061ec908ae49 5/1/2016 log. 
+2. **Function args**: C-tab
 
-Crashing with company?
-
-2. **Function args** 
-
-
+**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the functions "" (for semantic) and "" (for clang). These functions create a file in the root of the project, and the user should modify these files with the real paths of the include folders, then M-x load-file. 
 
 ## Source code navigation:
 
@@ -26,41 +22,49 @@ Source code navigation in C is implemented through gtags (a.k.a. ggtags or globa
 
 Why such backend?
 
-The main reason why ctags is that it seems that gtags is very good for C, and it provides super-cool functions (such as ggtags-find-tag-dwim).
+The main reason why gtags is that it seems that gtags is very good for C, and it provides super-cool functions (such as ggtags-find-tag-dwim).
 
 Main shortcuts/commands
 
-* create tags table:
+* create tags table: M-. then follow instructions
 
 * update tags table:
 
-* find entity/function declaration from a component/function instantiation:
+* find entity/function declaration from a component/function instantiation: M-.
 
-* list component/function instantiation from a component/function declaration:
+* list component/function instantiation from a component/function declaration: M-.
 
 ## Automatic indentation of code (t.ex. beautify)
 
+**TBD**
+
 ## Narrowing 
+
+**TBD**
 
 ## Flycheck and visualization of errors
 
+**TBD**
+
 ## Debug possiblility (ex: gdb, gcc integration)
+
+**TBD**
+
    * compile
    * breakpoint
 
 ## sr-speedbar with code browser
 
-Can be slow to update on startup. 
-When required a quick refresh: 
-M-x speedbar-update-contents
+Can be slow to update on startup. When required a quick refresh: M-x speedbar-update-contents
 
 ## Others
 
 ## Comments (to be removed)
+
 CODE BROWSE:
 
 M-.
-C: ggtags-find-tag-dwim jump to tag base on context: 
+ggtags-find-tag-dwim jump to tag base on context: 
 
 * If the tag at point is a definition, ggtags jumps to a reference. If there is more than one reference, it displays a list of references.
 * If the tag at point is a reference, ggtags jumps to tag definition.
