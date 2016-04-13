@@ -3,6 +3,7 @@
 ## Autocomplete variables names/functions
 
 At the moment, it is considered sufficient the one provided by vhdl-mode. 
+Start writing and then just press TAB multiple times to get completions. 
 
 ## Source code navigation:
 
@@ -49,19 +50,17 @@ NOTE: errors about "non visible libraries" can occour, this is due to the fact t
 
 If ghdl is not in the path, the flycheck mode is disabled. 
 
-Flycheck for VHDL: https://gist.github.com/MasWag/4b74f9ac8f1014a73246
+[1] Flycheck for VHDL: https://gist.github.com/MasWag/4b74f9ac8f1014a73246
 
 ## Debug possiblility (ex: gdb, gcc integration)
 
-**TBD**
+* compile: compilation is included in vhdl-mode (C-c C-k). Ghdl is configured by default and expected in the path. Depending on the compilator used, we could be forced to create the "work" directory (for example, when using Modelsim, this can be achieved with the command "vlib work"). 
 
-   * compile: compilation is included in vhdl-mode (C-c C-k). Ghdl is configured by default and expected in the path. Depending on the compilator used, we could be forced to create the "work" directory (for example, when using Modelsim, this can be achieved with the command "vlib work"). 
-
-   * breakpoint
+* breakpoint: not really needed in vhdl, used graphical tools to debug (gtkwave, Modelsim, etc.).
 
 ## sr-speedbar with code browser
 
-At the moment, it is considered sufficient the one provided by vhdl-mode:  
+At the moment, it is considered sufficient the browsing options provided by vhdl-mode when activating sr-speedbar.  
 
 ## Additional notes:
 
