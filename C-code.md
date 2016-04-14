@@ -12,7 +12,7 @@
 
 2. **Function args**: C-tab
 
-**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the functions "" (for semantic) and "" (for clang). These functions create a file in the root of the project, and the user should modify these files with the real paths of the include folders, then M-x load-file. 
+**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the functions "**ede-new-project**" (for semantic) and "**company-clang-project**" (for clang). These functions create a file in the root of the project, and the user should modify these files with the real paths of the include folders, then M-x load-file. 
 
 ## Source code navigation:
 
@@ -55,6 +55,8 @@ Narrowing:
 **TBD**
 
 ## Flycheck and visualization of errors
+
+**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the functions "**ede-new-project**" (for semantic) and "**company-clang-project**" (for clang). These functions create a file in the root of the project, and the user should modify these files with the real paths of the include folders, then M-x load-file. 
 
 **TBD**
 
