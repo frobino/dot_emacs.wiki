@@ -12,7 +12,9 @@
 
 2. **Function args**: C-tab
 
-**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the functions "**ede-new-project**" (for semantic) and "**company-clang-project**" (for clang). These functions create a file in the root of the project, and the user should modify these files with the real paths of the include folders, then M-x load-file. 
+**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the following custom functions (one time only): 
+  * "**ede-new-project**" (for semantic): create the cedet-projects.el file in the root of the project. The user should modify this file with the real paths of the include folders, then **M-x load-file** to expand the semantic autocomplete database. 
+  * "**company-clang-project**" (for clang): create the .dir-locals.el file in the root of the project. The user should modify this file with the real paths of the include folders, then **reload the buffer** to expand the clang autocomplete database. 
 
 ## Source code navigation:
 
@@ -56,9 +58,7 @@ Narrowing:
 
 ## Flycheck and visualization of errors
 
-**NOTE**: the autocomplete databases (both for semantic and clang) can be extended using the functions "**ede-new-project**" (for semantic) and "**company-clang-project**" (for clang). These functions create a file in the root of the project, and the user should modify these files with the real paths of the include folders, then M-x load-file. 
-
-**TBD**
+To work properly, Flycheck requires a flycheck-clang-include-path in dir-locals.el (created thorugh **company-clang-project** command) to solve headers. If this is not done, Flycheck will be stuck on non finding headers.
 
 ## Debug possiblility (ex: gdb, gcc integration)
 
