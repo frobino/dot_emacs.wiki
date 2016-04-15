@@ -62,10 +62,14 @@ To work properly, Flycheck requires a flycheck-clang-include-path in dir-locals.
 
 ## Debug possiblility (ex: gdb, gcc integration)
 
-**TBD**
+   * **compile**: **f5**, requires compilator in PATH. This is accomplished in Windows thanks to 
 
-   * compile
-   * breakpoint
+     (when mswindows-p
+        (setenv "PATH" (concat "E:\\cygwin64\\bin;" (getenv "PATH")))) 
+
+   * **breakpoint/gdb** 
+
+  **TBD**
 
 ## sr-speedbar with code browser
 
