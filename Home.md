@@ -20,4 +20,8 @@ The main required functionalities are:
 The look of the editor for all languages should be 2 columns, one for code, one for browsing (sr-speedbar)
 
 NOTE:
-This project is developed to be as less intrusive as possible, i.e. it does NOT install automatically any package in your emacs. If missing packages are detected, a message will appear in the *Message* buffer. The user can then decide if to install manually the specific package or not. However, if not all required packages are installed, we cannot ensure that all functionalities are supported. 
+This project is developed to be as less intrusive as possible, i.e. it does NOT install automatically any package in your emacs. If missing packages are detected, a message will appear in the *Message* buffer. The user can then decide if to install manually the specific package or not. However, if not all required packages are installed, we cannot ensure that all functionalities are supported.
+
+NOTE2:
+Windows users (but also Linux users) should check that some tools are specified in PATH.
+Especially Windows users should modify in the .el files the paths to some tools indicating where they are installed on their local PCs. 
